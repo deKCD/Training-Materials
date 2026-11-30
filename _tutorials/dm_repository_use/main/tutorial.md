@@ -27,7 +27,7 @@ key_points:
 - Contributions are welcome via GitHub issues and pull requests.
 version:
     - main
-life_cycle: under development
+life_cycle: active
 contributions:
   authorship:
   - Alain Becam
