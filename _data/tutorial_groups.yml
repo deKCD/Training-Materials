@@ -41,6 +41,7 @@
   tutorials:
     - DM_in_the_deNBI_cloud
     - dm_repository_use
+    - dm_tech_guide
 
 - title: Incubator
   description: Tutorials in this group are under review.
